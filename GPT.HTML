@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Grid Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+       
+       
+            grid-auto-rows: 150px;
+            /* base row height */
+            gap: 20px;
+            /* space between items */
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #000;
+        }
+
+        /* Colors */
+        .purple {
+            background: #8c6cff;
+            color: #fff;
+        }
+
+        .yellow {
+            background: #ffcc66;
+        }
+
+        .light {
+            background: #eae4ff;
+        }
+
+        .white {
+            background: #fff;
+            border: 1px solid #ddd;
+        }
+
+        /* Positioning (basic grid with row/column spans) */
+        .card1 {
+            grid-column: 1;
+            grid-row: 1 / span 2;
+        }
+
+        /* tall left */
+        .card2 {
+            grid-column: 2 / span 2;
+            grid-row: 1;
+        }
+
+        /* wide top middle */
+        .card3 {
+            grid-column: 4;
+            grid-row: 1 / span 2;
+        }
+
+        /* tall right */
+        .card4 {
+            grid-column: 1;
+            grid-row: 3;
+        }
+
+        /* bottom left */
+        .card5 {
+            grid-column: 2;
+            grid-row: 2 / span 2;
+        }
+
+        /* tall center */
+        .card6 {
+            grid-column: 3;
+            grid-row: 2;
+        }
+
+        /* middle small */
+        .card7 {
+            grid-column: 4;
+            grid-row: 3;
+        }
+
+        /* bottom right */
+        .card8 {
+            grid-column: 2 / span 2;
+            grid-row: 3;
+        }
+
+        /* wide bottom middle */
+    </style>
+</head>
+
+<body>
+    <div class="grid">
+        <div class="card yellow card1">Card 1</div>
+        <div class="card purple card2">Card 2</div>
+        <div class="card light card3">Card 3</div>
+        <div class="card yellow card4">Card 4</div>
+        <div class="card white card5">Card 5</div>
+        <div class="card yellow card6">Card 6</div>
+        <div class="card white card7">Card 7</div>
+        <div class="card purple card8">Card 8</div>
+    </div>
+</body>
+
+</html>

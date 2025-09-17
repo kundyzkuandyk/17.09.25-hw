@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            display: grid;
+            place-content: center;
+        }
+
+        .container {
+            display: grid;
+
+            width: 1000px;
+            height: 700px;
+            background-color: rgb(227, 234, 251);
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            gap: 20px;
+            font-family: DM Sans;
+            border-radius: 10px;
+
+
+
+        }
+
+        .container-1 {
+            background-color: hsl(31, 66%, 93%);
+
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 1;
+            grid-column-end: 2;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            color: black;
+            font-size: 30px;
+            padding: 10px;
+            font-weight: 600;
+            letter-spacing: -1px;
+            align-items: center;
+
+        }
+
+        .blue {
+            color: hsl(256, 67%, 59%);
+        }
+
+        .container-2 {
+            background-color: hsl(256, 67%, 59%);
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 2;
+            grid-column-end: 4;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            padding-top: 20px;
+            color: white;
+
+
+        }
+
+        .container-2 span {
+            font-size: 40px;
+            align-items: center;
+
+        }
+
+        .yellow {
+            color: hsl(39, 100%, 71%);
+        }
+
+        .container-3 {
+            background-color: rgb(255, 255, 255);
+            grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            border-radius: 10px;
+            overflow: hidden;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 20px;
+        }
+
+        .container-4 {
+            background-color: rgb(152, 52, 129);
+            grid-row-start: 1;
+            grid-row-end: 3;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            border-radius: 10px;
+            overflow: hidden;
+            padding-top: 30px;
+            padding-left: 20px;
+            background-color: hsl(254, 88%, 90%);
+            letter-spacing: -1px;
+        }
+
+        .container-4 img {
+            margin-top: 20px;
+        }
+
+        .container-4 span {
+            font-size: 30px;
+            font-weight: 600;
+
+        }
+
+        .container-5 {
+            background-color: hsl(39, 100%, 71%);
+
+            grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            border-radius: 10px;
+            overflow: hidden;
+            font-size: 20px;
+            padding: 20px;
+
+        }
+
+        .container-5 span {
+            font-weight: 600;
+            line-height: 0%;
+
+        }
+
+
+
+        .container-6 {
+            background-color: hsl(39, 100%, 71%);
+
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 2;
+            grid-row-end: 4;
+            border-radius: 10px;
+            padding: 20px;
+            letter-spacing: -1px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+
+        .container-6 span {
+            font-size: 30px;
+            font-weight: 600;
+            line-height: 30px;
+
+        }
+
+        .container-7 {
+            background-color: white;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            border-radius: 10px;
+            padding: 20px;
+
+        }
+
+
+        .container-8 {
+            background-color: hsl(256, 67%, 59%);
+
+            grid-column-start: 3;
+            grid-column-end: 5;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            border-radius: 10px;
+            display: flex;
+            padding: 10px;
+        }
+
+        .container-8 span {
+            margin-top: 30px;
+            margin-left: 20px;
+            font-size: 30px;
+            font-weight: 500;
+            color: white;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="container-1">
+            <div class="one-text"> <span>Create and <br>schedule <br>content<br></span><span class="blue">
+                    quicker.</span></div>
+            <br><Img src="assets/images/illustration-create-post.webp" width="150px">
+        </div>
+        <div class="container-2">
+            <div class="one-text"> <span>Social Media</span><span class="yellow"> 10x</span><span><br> Faster with
+                    AI</span><br><img src="assets/images/illustration-five-stars.webp">
+                <p>Over 4,000 5-star reviews</p>
+            </div>
+        </div>
+        <div class="container-3"><img src="assets/images/illustration-multiple-platforms.webp" width="400px">
+            <span>Manage<br> multiple<br>
+                accounts and<br>
+                platforms.</span>
+        </div>
+        <div class="container-4"><span>Schedule to <br>social media.</span><img
+                src="assets/images/illustration-schedule-posts.webp" width="400px">
+            <p>Optimize post timings<br> to publish content at<br> the perfect time for <br>your audience.</p>
+        </div>
+        <div class="container-5"><span>Maintain a <br>consistent<br> posting<br> schedule.</span><img
+                src="assets/images/illustration-consistent-schedule.webp" width="200"></div>
+        <div class="container-6"><span>Write your<br> content<br> using AI.</span><img
+                src="assets/images/illustration-ai-content.webp" width="200px"> </div>
+        <div class="container-7">
+            <h1>>56%</h1> <span class="span">faster audience growth</span><img
+                src="assets/images/illustration-audience-growth.webp" width="100px">
+        </div>
+        <div class="container-8"><img src="assets/images/illustration-grow-followers.webp" width="200px"> <span>Grow
+                followers<br> with non-stop <br>content.</span>
+        </div>
+
+</body>
+
+</html>
